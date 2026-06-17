@@ -1,0 +1,29 @@
+{
+  "name": "mathendpoint",
+  "version": "1.0.0",
+  "description": "mathendpoint",
+  "main": "src/index.js",
+  "type": "module",
+  "homepage": "https://github.com/eoztemel-lgtm/mathendpoint#readme",
+  "bugs": {
+    "url": "https://github.com/eoztemel-lgtm/mathendpoint/issues"
+  },
+  "scripts": {
+    "start": "DB_HOST=/tmp DB_PORT=5433 DB_USER=globalit DB_NAME=postgres node src/index.js",
+    "dev": "DB_HOST=/tmp DB_PORT=5433 DB_USER=globalit DB_NAME=postgres nodemon src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eoztemel-lgtm/mathendpoint.git"
+  },
+  "license": "ISC",
+  "author": "eoztemel",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "knex": "^3.2.10",
+    "nodemon": "^3.1.14",
+    "pg": "^8.21.0",
+    "typescript": "^6.0.3"
+  }
+}
